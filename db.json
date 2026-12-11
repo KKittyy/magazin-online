@@ -1,0 +1,74 @@
+{
+	"produse":[
+		{
+			"id":1,
+			"name": "Baton",
+			"description": "Baton cafenie cu arahide.",
+			"price": 100,
+			"photo_url": "img/baton.png"
+		},
+		{
+			"id":2,
+			"name": "Brândușa",
+			"description": "Pralină din ciocolată cu un strat de cacao și napoletană.",
+			"price": 150,
+			"photo_url": "img/brandusa.png"
+		},
+		{
+			"id":3,
+			"name": "Cheița de aur",
+			"description": "Mini blocuri de caramelă.",
+			"price": 100,
+			"photo_url": "img/caramele.png"
+		},
+		{
+			"id":4,
+			"name": "Crinul de aur",
+			"description": "Bomboane cu umplutură de caramelă într-un strat de ciocolată.",
+			"price": 200,
+			"photo_url": "img/crinul de aur.png"
+		},
+		{
+			"id":5,
+			"name": "Inspiratie",
+			"description": "Bomboane din masă de jeleu de gust de vișină.",
+			"price": 150,
+			"photo_url": "img/inspiratie.png"
+		},
+		{
+			"id":6,
+			"name": "Lămâița",
+			"description": "Mini batoane făcute din zahăr cu aroma de lămâița.",
+			"price": 225,
+			"photo_url": "img/lamaita.png"
+		},
+		{
+			"id":7,
+			"name": "Pasărea măiastră",
+			"description": "Mini batoane făcute din laptele de la păsări în ciocolată.",
+			"price": 225,
+			"photo_url": "img/pasarea.png"
+		},
+		{
+			"id":8,
+			"name": "Moldova",
+			"description": "Praline de ciocolată glasat cu foi de vafele și de arahide.",
+			"price": 150,
+			"photo_url": "img/praline.png"
+		},
+		{
+			"id":9,
+			"name": "Prune",
+			"description": "Bomboane cu jeleu cu aromă de prune.",
+			"price": 200,
+			"photo_url": "img/prune.png"
+		},
+		{
+			"id":10,
+			"name": "Răcușori",
+			"description": "Bomboane tari cu praline înăuntru",
+			"price": 175,
+			"photo_url": "img/racusori.png"
+		}
+	]
+}
